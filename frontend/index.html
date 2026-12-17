@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Create your account</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <main>
+        <p class="eyebrow">Get started</p>
+        <h1>Create your account</h1>
+        <p class="intro">Enter your details below to complete your registration.</p>
+        <form action="http://127.0.0.1:8000/register" method="post" enctype="multipart/form-data">
+            <div>
+                <label for="username">Username</label>
+                <input id="username" name="username" type="text" autocomplete="username" required>
+            </div>
+            <div>
+                <label for="age">Age</label>
+                <input id="age" name="age" type="number" min="1" max="120" inputmode="numeric" required>
+            </div>
+            <div>
+                <label for="profile">Profile photo</label>
+                <input id="profile" name="profile" type="file" accept="image/*" required>
+                <p class="hint">Choose an image to upload with your registration.</p>
+            </div>
+            <button type="submit">Create account</button>
+        </form>
+    </main>
+</body>
+
+</html>
